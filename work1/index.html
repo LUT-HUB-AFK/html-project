@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Мой проект — Факты и фото</title>
+    <link rel="stylesheet" href="style.css">
+<style>
+        body {
+            font-family: system-ui, Arial, sans-serif;
+            line-height: 1.5;
+            padding: 1rem;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        header,
+        main,
+        footer {
+            padding: 0.5rem 0;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0.5rem 0;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Интересные факты и фотографии</h1>
+        <p>Краткая страница для финального проекта — валидный и доступный HTML.</p>
+    </header>
+
+    <main>
+        <section aria-labelledby="facts-heading">
+            <h2 id="facts-heading">Факты</h2>
+            <p>Ниже — список из трёх пунктов (требование задания).</p>
+            <ul>
+                <li>HTML5 упрощает создание семантической структуры страницы.</li>
+                <li>Альт-теги у картинок важны для людей, использующих экранные читалки.</li>
+                <li>Валидатор W3C помогает найти синтаксические ошибки в разметке.</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">Галерея (минимум 3 изображения)</h2>
+            <div class="gallery">
+                <figure>
+                    <img src="https://picsum.photos/id/1015/800/500" alt="Горный пейзаж с озером и облачным небом" />
+                    <figcaption>Горный пейзаж.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://picsum.photos/id/1025/800/500" alt="Старое дерево на фоне заката" />
+                    <figcaption>Дерево на закате.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://picsum.photos/id/237/800/500" alt="Крупный план собаки, смотрящей в камеру" />
+                    <figcaption>Дружелюбная собака.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section aria-labelledby="links-heading">
+            <h2 id="links-heading">Полезные ссылки</h2>
+            <p>Пример внешней ссылки (требуется): <a href="https://validator.w3.org/" target="_blank"
+                    rel="noopener noreferrer">W3C Markup Validation Service</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Автор: Твоё имя — дата: <time datetime="2026-01-23">23 января 2026</time></p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,99 @@
+/* ===== Общие стили ===== */
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: system-ui, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f8;
+    color: #222;
+  }
+  
+  /* ===== Шапка ===== */
+  header {
+    background-color: #1f2937;
+    color: #ffffff;
+    padding: 1.5rem;
+  }
+  
+  header h1 {
+    margin: 0 0 0.5rem 0;
+  }
+  
+  header p {
+    margin: 0;
+    opacity: 0.9;
+  }
+  
+  /* ===== Основной контент ===== */
+  main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  
+  section {
+    margin-bottom: 2rem;
+  }
+  
+  h2 {
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 0.3rem;
+  }
+  
+  /* ===== Список ===== */
+  ul {
+    padding-left: 1.2rem;
+  }
+  
+  li {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* ===== Галерея ===== */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+  
+  figure {
+    background-color: #ffffff;
+    padding: 0.5rem;
+    border-radius: 8px;
+  }
+  
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+  
+  figcaption {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+    color: #555;
+  }
+  
+  /* ===== Ссылки ===== */
+  a {
+    color: #2563eb;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  /* ===== Подвал ===== */
+  footer {
+    background-color: #e5e7eb;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+  
